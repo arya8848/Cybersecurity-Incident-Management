@@ -2106,31 +2106,7 @@ tbody tr:hover td {
     animation: none;
   }
 }
-/* CYCLIC HEALTH GAUGE ANIMATION */
 
-.gauge-ring {
-  animation: healthGaugeCycle 5s ease-in-out infinite;
-}
-
-@keyframes healthGaugeCycle {
-  0% {
-    --score: 0deg;
-  }
-
-  50% {
-    --score: 360deg;
-  }
-
-  100% {
-    --score: 0deg;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .gauge-ring {
-    animation: none;
-  }
-}
 
 /* =====================================
    CYBERSHIELD NETWORK MONITORING PAGE
