@@ -2106,31 +2106,28 @@ tbody tr:hover td {
     animation: none;
   }
 }
-/* HEALTH SCORE CARD ENTRANCE ANIMATION */
+/* CYCLIC HEALTH GAUGE ANIMATION */
 
-.health-panel {
-  animation: scoreCardEnter 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+.gauge-ring {
+  animation: healthGaugeCycle 5s ease-in-out infinite;
 }
 
-@keyframes scoreCardEnter {
+@keyframes healthGaugeCycle {
   0% {
-    opacity: 0;
-    transform: translateY(35px) scale(0.96);
+    --score: 0deg;
   }
 
-  60% {
-    opacity: 1;
-    transform: translateY(-5px) scale(1.01);
+  50% {
+    --score: 360deg;
   }
 
   100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
+    --score: 0deg;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .health-panel {
+  .gauge-ring {
     animation: none;
   }
 }
