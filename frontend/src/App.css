@@ -2464,7 +2464,7 @@ tbody tr:hover td {
   .network-detail-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  
+
   .network-topology-panel,
   .network-devices-panel,
   .network-detail-panel {
@@ -2478,6 +2478,186 @@ tbody tr:hover td {
   }
 
   .network-stat-card {
+    transition: none;
+  }
+}
+
+/* =====================================
+   CYBERSHIELD ACTIVITY LOG
+===================================== */
+
+.activity-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.activity-panel {
+  padding: 24px;
+  min-width: 0;
+}
+
+.activity-controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 22px 0 28px;
+}
+
+.activity-controls input,
+.activity-controls select {
+  padding: 12px 15px;
+  border: 1px solid rgba(100, 180, 170, 0.2);
+  border-radius: 9px;
+  background: rgba(5, 20, 23, 0.8);
+  color: #e7ffff;
+  outline: none;
+}
+
+.activity-controls input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.activity-controls input:focus,
+.activity-controls select:focus {
+  border-color: #37e5d0;
+}
+
+.activity-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-left: 8px;
+}
+
+.activity-timeline::before {
+  content: '';
+  position: absolute;
+  top: 22px;
+  bottom: 22px;
+  left: 23px;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    rgba(55, 229, 208, 0.55),
+    rgba(55, 229, 208, 0.05)
+  );
+}
+
+.activity-item {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+}
+
+.activity-marker {
+  z-index: 1;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 700;
+  background: #123b35;
+  border: 1px solid rgba(55, 229, 208, 0.4);
+  color: #42e5b8;
+  box-shadow: 0 0 15px rgba(55, 229, 208, 0.1);
+}
+
+.activity-marker.updated {
+  background: #26334b;
+  border-color: rgba(85, 169, 237, 0.4);
+  color: #75baff;
+}
+
+.activity-content {
+  flex: 1;
+  min-width: 0;
+  padding: 17px 19px;
+  border-radius: 12px;
+  border: 1px solid rgba(100, 180, 170, 0.13);
+  background: rgba(10, 32, 34, 0.55);
+  transition: 0.25s ease;
+}
+
+.activity-content:hover {
+  border-color: rgba(55, 229, 208, 0.3);
+  background: rgba(15, 43, 44, 0.7);
+}
+
+.activity-item-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.activity-item-heading h4 {
+  color: #eaffff;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.activity-item-heading p {
+  color: #91aaa9;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.activity-type {
+  flex-shrink: 0;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.activity-type.reported {
+  color: #42e5b8;
+  background: rgba(45, 220, 160, 0.1);
+}
+
+.activity-type.updated {
+  color: #75baff;
+  background: rgba(85, 169, 237, 0.12);
+}
+
+.activity-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(100, 180, 170, 0.1);
+  color: #789593;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .activity-panel {
+    padding: 15px;
+  }
+
+  .activity-item {
+    gap: 12px;
+  }
+
+  .activity-item-heading {
+    flex-direction: column;
+  }
+
+  .activity-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .activity-content {
     transition: none;
   }
 }

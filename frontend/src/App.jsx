@@ -744,7 +744,15 @@ function App() {
 
         <Route
           path="/activity-log"
-          element={<main className="main-content"><ActivityLog /></main>}
+          element={
+            <main className="main-content">
+              <ActivityLog
+                incidents={incidents}
+                loading={loading}
+                error={error}
+              />
+            </main>
+          }
         />
 
         <Route
