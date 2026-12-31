@@ -2010,3 +2010,74 @@ textarea:focus-visible {
   border-color: rgba(55, 229, 208, 0.4);
   box-shadow: 0 12px 35px rgba(0, 220, 200, 0.12);
 }
+/* PREMIUM DASHBOARD TYPOGRAPHY */
+
+.dashboard-heading h1 {
+  font-size: clamp(24px, 2vw, 32px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #f0ffff;
+}
+
+.panel-heading h3 {
+  color: #e7ffff;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.dashboard-heading p {
+  color: #91aaa9;
+  line-height: 1.6;
+}
+/* PREMIUM TABLE INTERACTIONS */
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+tbody tr {
+  transition: background 0.25s ease;
+}
+
+tbody tr:hover {
+  background: rgba(45, 220, 196, 0.06);
+}
+
+th {
+  letter-spacing: 0.5px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+td {
+  transition: color 0.2s ease;
+}
+
+tbody tr:hover td {
+  color: #eaffff;
+}
+/* PREMIUM CYBERSECURITY SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071312;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00cdb8, #536dfe);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #37e5d0;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #00cdb8 #071312;
+}
