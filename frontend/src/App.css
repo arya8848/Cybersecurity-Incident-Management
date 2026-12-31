@@ -1563,3 +1563,126 @@ td {
   opacity: 0.6;
   cursor: not-allowed;
 }
+
+/* =================================
+   CYBERSHIELD AMBIENT LIGHT EFFECT
+================================= */
+
+.soc-app {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 15% 10%,
+      rgba(0, 190, 180, 0.10),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(70, 80, 255, 0.09),
+      transparent 38%
+    ),
+    linear-gradient(135deg, #071312, #08101c 55%, #071312);
+}
+
+/* Floating light orbs */
+
+.soc-app::before,
+.soc-app::after {
+  content: '';
+  position: fixed;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.soc-app::before {
+  top: 5%;
+  left: 15%;
+  background: #00d8c0;
+  animation: floatLightOne 18s ease-in-out infinite alternate;
+}
+
+.soc-app::after {
+  right: 5%;
+  bottom: 0;
+  background: #6554ff;
+  animation: floatLightTwo 22s ease-in-out infinite alternate;
+}
+
+@keyframes floatLightOne {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+  }
+  50% {
+    transform: translate(100px, 80px) scale(1.15);
+  }
+  100% {
+    transform: translate(-40px, 150px) scale(1);
+  }
+}
+
+@keyframes floatLightTwo {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-100px, -80px) scale(1.2);
+  }
+  100% {
+    transform: translate(60px, -120px) scale(0.9);
+  }
+}
+
+/* Keep application content above background effects */
+
+.sidebar,
+.main-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* =================================
+   PREMIUM GLASSMORPHISM PANELS
+================================= */
+
+.panel,
+.metric-card,
+.filter-bar {
+  background: linear-gradient(
+    135deg,
+    rgba(17, 38, 36, 0.78),
+    rgba(9, 25, 30, 0.72)
+  );
+
+  border: 1px solid rgba(80, 190, 180, 0.16);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.025);
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.panel:hover,
+.metric-card:hover {
+  border-color: rgba(65, 220, 200, 0.35);
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.3),
+    0 0 22px rgba(0, 210, 190, 0.07);
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+}
