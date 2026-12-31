@@ -2661,3 +2661,158 @@ tbody tr:hover td {
     transition: none;
   }
 }
+
+/* =====================================
+   CYBERSHIELD SETTINGS PAGE
+===================================== */
+
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.settings-section {
+  padding: 25px;
+  border: 1px solid rgba(100, 180, 170, 0.16);
+  border-radius: 15px;
+  background: rgba(10, 32, 34, 0.55);
+  backdrop-filter: blur(14px);
+  transition: 0.3s ease;
+}
+
+.settings-section:hover {
+  border-color: rgba(55, 229, 208, 0.3);
+}
+
+.settings-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.settings-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(55, 229, 208, 0.1);
+  color: #42e5d0;
+  font-size: 22px;
+}
+
+.settings-section-heading h3 {
+  color: #eaffff;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.settings-section-heading p {
+  color: #829e9b;
+  font-size: 12px;
+}
+
+.settings-option,
+.settings-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(100, 180, 170, 0.1);
+}
+
+.settings-option h4 {
+  color: #dff7f4;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.settings-option p {
+  color: #829e9b;
+  font-size: 11px;
+}
+
+.settings-option input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #37e5d0;
+  cursor: pointer;
+}
+
+.settings-option select {
+  padding: 10px 14px;
+  border: 1px solid rgba(100, 180, 170, 0.25);
+  border-radius: 8px;
+  background: #0b2425;
+  color: #eaffff;
+  cursor: pointer;
+}
+
+.settings-option select:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.settings-info-row span {
+  color: #829e9b;
+  font-size: 12px;
+}
+
+.settings-info-row strong {
+  color: #dff7f4;
+  font-size: 12px;
+  text-align: right;
+}
+
+.settings-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 5px 2px;
+}
+
+.settings-footer p {
+  color: #829e9b;
+  font-size: 11px;
+}
+
+.settings-reset-btn {
+  padding: 11px 18px;
+  border: 1px solid rgba(237, 102, 117, 0.35);
+  border-radius: 9px;
+  background: rgba(237, 102, 117, 0.08);
+  color: #ed8995;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.settings-reset-btn:hover {
+  background: rgba(237, 102, 117, 0.17);
+  border-color: #ed6675;
+}
+
+@media (max-width: 650px) {
+  .settings-section {
+    padding: 17px;
+  }
+
+  .settings-option {
+    align-items: flex-start;
+  }
+
+  .settings-info-row {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-section,
+  .settings-reset-btn {
+    transition: none;
+  }
+}
