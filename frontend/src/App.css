@@ -2189,8 +2189,9 @@ tbody tr:hover td {
 
 .network-stats {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 18px;
+  width: 100%;
 }
 
 .network-stat-card {
