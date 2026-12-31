@@ -1800,3 +1800,72 @@ textarea:focus-visible {
   outline: 2px solid #45d9c5;
   outline-offset: 3px;
 }
+
+/* =================================
+   CYBERSHIELD ANALYTICS GLOW
+================================= */
+
+/* Health gauge glow */
+.gauge-ring {
+  filter: drop-shadow(0 0 12px rgba(45, 225, 190, 0.18));
+  transition: filter 0.3s ease;
+}
+
+.health-panel:hover .gauge-ring {
+  filter: drop-shadow(0 0 22px rgba(45, 225, 190, 0.35));
+}
+
+/* Metric number styling */
+.metric-card strong {
+  color: #e7ffff;
+  text-shadow: 0 0 15px rgba(55, 220, 200, 0.12);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.metric-card:hover strong {
+  color: #65f4df;
+  text-shadow: 0 0 18px rgba(55, 220, 200, 0.3);
+}
+
+/* Animated severity bars */
+.chart-fill {
+  transform-origin: left center;
+  animation: chartReveal 1s ease-out both;
+}
+
+@keyframes chartReveal {
+  from {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+/* Live status indicator */
+.live-label span,
+.connection-dot,
+.status-dot,
+.network-status i {
+  animation: statusPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+  0%, 100% {
+    box-shadow: 0 0 4px currentColor;
+    opacity: 1;
+  }
+
+  50% {
+    box-shadow: 0 0 13px currentColor;
+    opacity: 0.65;
+  }
+}
+
+/* Network topology glow */
+.network-node circle {
+  filter: drop-shadow(0 0 5px rgba(65, 220, 195, 0.35));
+}
