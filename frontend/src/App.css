@@ -1588,31 +1588,33 @@ td {
 
 /* Floating light orbs */
 
+/* ENHANCED FLOATING AMBIENT LIGHTS */
+
 .soc-app::before,
 .soc-app::after {
   content: '';
   position: fixed;
-  width: 420px;
-  height: 420px;
+  width: 520px;
+  height: 520px;
   border-radius: 50%;
-  filter: blur(100px);
-  opacity: 0.18;
+  filter: blur(110px);
+  opacity: 0.26;
   pointer-events: none;
   z-index: -1;
 }
 
 .soc-app::before {
   top: 5%;
-  left: 15%;
-  background: #00d8c0;
-  animation: floatLightOne 18s ease-in-out infinite alternate;
+  left: 12%;
+  background: #00e5d0;
+  animation: floatLightOne 20s ease-in-out infinite alternate;
 }
 
 .soc-app::after {
-  right: 5%;
+  right: 3%;
   bottom: 0;
   background: #6554ff;
-  animation: floatLightTwo 22s ease-in-out infinite alternate;
+  animation: floatLightTwo 25s ease-in-out infinite alternate;
 }
 
 @keyframes floatLightOne {
