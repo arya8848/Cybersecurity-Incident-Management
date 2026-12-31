@@ -731,7 +731,15 @@ function App() {
 
         <Route
           path="/analytics"
-          element={<main className="main-content"><Analytics /></main>}
+          element={
+            <main className="main-content">
+              <Analytics
+                incidents={incidents}
+                loading={loading}
+                error={error}
+              />
+            </main>
+          }
         />
 
         <Route
