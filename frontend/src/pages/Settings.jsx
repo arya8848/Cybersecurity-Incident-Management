@@ -1,0 +1,11 @@
+
+function Settings() {
+  return (
+    <div>
+      <h1>Settings</h1>
+      <p>Manage CyberShield application settings.</p>
+    </div>
+  );
+}
+
+export default Settings;
