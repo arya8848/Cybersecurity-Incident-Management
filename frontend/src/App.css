@@ -1925,3 +1925,55 @@ textarea:focus-visible {
     animation: none;
   }
 }
+
+/* =================================
+   SMOOTH DASHBOARD ANIMATIONS
+================================= */
+
+.panel {
+  animation: panelAppear 0.7s ease both;
+}
+
+.metrics-grid .metric-card:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.metrics-grid .metric-card:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.metrics-grid .metric-card:nth-child(3) {
+  animation-delay: 0.19s;
+}
+
+.metrics-grid .metric-card:nth-child(4) {
+  animation-delay: 0.26s;
+}
+
+@keyframes panelAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.panel:hover {
+  transform: translateY(-2px);
+}
+
+.metric-card {
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .metric-card {
+    animation: none !important;
+    transform: none !important;
+  }
+}
