@@ -1807,14 +1807,10 @@ textarea:focus-visible {
    CYBERSHIELD ANALYTICS GLOW
 ================================= */
 
-/* Health gauge glow */
+/* Stable health gauge glow */
 .gauge-ring {
   filter: drop-shadow(0 0 12px rgba(45, 225, 190, 0.18));
-  transition: filter 0.3s ease;
-}
-
-.health-panel:hover .gauge-ring {
-  filter: drop-shadow(0 0 22px rgba(45, 225, 190, 0.35));
+  transition: none;
 }
 
 /* Metric number styling */
@@ -2106,7 +2102,6 @@ tbody tr:hover td {
     animation: none;
   }
 }
-
 
 /* =====================================
    CYBERSHIELD NETWORK MONITORING PAGE
