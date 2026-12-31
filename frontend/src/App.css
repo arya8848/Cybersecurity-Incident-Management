@@ -1977,3 +1977,36 @@ textarea:focus-visible {
     transform: none !important;
   }
 }
+/* PREMIUM METRIC CARD DETAILS */
+
+.metric-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #37e5d0,
+    #6685ff,
+    transparent
+  );
+  opacity: 0.65;
+}
+
+.metric-card strong {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.5px;
+}
+
+.metric-card:hover {
+  border-color: rgba(55, 229, 208, 0.4);
+  box-shadow: 0 12px 35px rgba(0, 220, 200, 0.12);
+}
