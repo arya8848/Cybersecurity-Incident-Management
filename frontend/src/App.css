@@ -2081,3 +2081,26 @@ tbody tr:hover td {
   scrollbar-width: thin;
   scrollbar-color: #00cdb8 #071312;
 }
+/* SMOOTH PAGE TRANSITIONS */
+
+.main-content {
+  animation: pageFadeIn 0.45s ease-out;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-content {
+    animation: none;
+  }
+}
