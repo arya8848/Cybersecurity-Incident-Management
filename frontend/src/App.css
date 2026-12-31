@@ -1869,3 +1869,59 @@ textarea:focus-visible {
 .network-node circle {
   filter: drop-shadow(0 0 5px rgba(65, 220, 195, 0.35));
 }
+
+/* =================================
+   FLOATING CYBER PARTICLES
+================================= */
+
+.soc-app {
+  background-image:
+    radial-gradient(circle, rgba(74, 235, 215, 0.5) 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(105, 135, 255, 0.4) 1px, transparent 1.5px),
+    radial-gradient(
+      ellipse at 15% 10%,
+      rgba(0, 190, 180, 0.10),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(70, 80, 255, 0.09),
+      transparent 38%
+    ),
+    linear-gradient(135deg, #071312, #08101c 55%, #071312);
+
+  background-size:
+    180px 180px,
+    250px 250px,
+    auto,
+    auto,
+    auto;
+
+  animation: particleDrift 45s linear infinite;
+}
+
+@keyframes particleDrift {
+  from {
+    background-position:
+      0 0,
+      80px 100px,
+      center,
+      center,
+      center;
+  }
+
+  to {
+    background-position:
+      180px 180px,
+      -170px 250px,
+      center,
+      center,
+      center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .soc-app {
+    animation: none;
+  }
+}
