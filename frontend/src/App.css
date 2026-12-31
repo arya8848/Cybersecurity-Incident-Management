@@ -2131,3 +2131,42 @@ tbody tr:hover td {
     animation: none;
   }
 }
+/* ANIMATED HEALTH SCORE PROGRESS */
+
+@property --animated-score {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.gauge-ring {
+  --animated-score: 0deg;
+
+  background: conic-gradient(
+    from 225deg,
+    #e4a24c 0deg,
+    #34d9b9 var(--animated-score),
+    #18342f var(--animated-score),
+    #18342f 270deg,
+    transparent 270deg
+  );
+
+  animation: fillHealthGauge 2s ease-out forwards;
+}
+
+@keyframes fillHealthGauge {
+  from {
+    --animated-score: 0deg;
+  }
+
+  to {
+    --animated-score: var(--score);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gauge-ring {
+    animation: none;
+    --animated-score: var(--score);
+  }
+}
